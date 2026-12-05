@@ -34,4 +34,4 @@ Docker, Linux, Git, AWS, Prometheus, Grafana, n8n
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/omar-radwan-99794a27a) · [Website](https://www.omar-radwan.com/) · omarobrashy2004@gmail.com · Mannheim, Germany · English C1 · German B1
+[LinkedIn](https://www.linkedin.com/in/omar-radwan-99794a27a) · [Website](https://www.omar-radwan.com/) · omarobrashy2004@gmail.com · Mannheim, Germany
