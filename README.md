@@ -6,4 +6,4 @@ Software engineer and data science master's student at the University of Mannhei
 
 **Tech:** Python, SQL, TypeScript, C#, FastAPI, Node.js, ASP.NET Core, PostgreSQL, PyTorch, FAISS, React, Docker, Linux, AWS, Prometheus, Grafana, n8n
 
-[LinkedIn](https://www.linkedin.com/in/omar-radwan-99794a27a) · [Website](https://www.omar-radwan.com/) · Mannheim, Germany · English C1 · German B1
+[LinkedIn](https://www.linkedin.com/in/omar-radwan-99794a27a) · [Website](https://www.omar-radwan.com/) · Mannheim, Germany
